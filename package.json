@@ -1,0 +1,12 @@
+{
+  "name": "the-links-ktv",
+  "version": "1.0.0",
+  "description": "THE LINKS • VIP KTV — Premium Karaoke Batam",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

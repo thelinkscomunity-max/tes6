@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1" />
+    <title>THE LINKS • VIP KTV</title>
+    <meta name="description" content="THE LINKS • VIP KTV Batam — Premier Luxury Karaoke Experience" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="THE LINKS • VIP KTV" />
+    <meta property="og:description" content="THE LINKS • VIP KTV Batam — Premier Luxury Karaoke Experience" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="../opengraph.jpg" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="preload" href="../app.css" as="style" />
+    <link rel="preload" href="../app.js" as="script" />
+    <link rel="preload" href="../menubg.webp" as="image" />
+    <link rel="stylesheet" href="../app.css" />
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+    <script>
+      try {
+        firebase.initializeApp({
+          apiKey: "AIzaSyBEx2cWIr5e1vZamz65kq8cO1JQ0cUAzuQ",
+          authDomain: "karaoke-control.firebaseapp.com",
+          databaseURL: "https://karaoke-control-default-rtdb.firebaseio.com",
+          projectId: "karaoke-control",
+          storageBucket: "karaoke-control.firebasestorage.app",
+          messagingSenderId: "868744728649",
+          appId: "1:868744728649:web:500e5bec0ce4ca70f62f98"
+        });
+        window._ktvFirebaseDb = firebase.database();
+      } catch(e) { console.warn('Firebase init failed', e); }
+    </script>
+    <script type="module" src="../app.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
